@@ -878,3 +878,14 @@ openclaw plugins install @memtensor/memos-local-openclaw-plugin
 ## License
 
 MIT — See [LICENSE](../../LICENSE) for details.
+
+## Local repo purpose
+
+This local Git repository is used to track machine-local changes made under
+`~/.openclaw/extensions/memos-local-openclaw-plugin`, especially when the plugin
+folder itself is not attached to an upstream Git repository.
+
+Typical uses:
+- preserve local fixes with commits
+- diff/rollback plugin changes safely
+- keep a minimal audit trail for emergency patches and validation work
